@@ -19,7 +19,7 @@ I'm a passionate AI Engineer at **iCogLabs**, dedicated to building intelligent 
 ### 🎯 What I Do
 
 - 🎓 **Computer Science Student** at **Unity University**
-- 🔭 Currently working as an **AI/ML Intern at iCogLab**
+- 🔭 Currently working as an **AI/ML Engineer at iCogLab**
 - 🌱 Learning **Machine Learning** and **Full Stack Web Development**
 - 🧠 Passionate about **AI model development** and **web applications**
 - 🤝 **Open for collaboration** on **innovative projects** that solve real problems
