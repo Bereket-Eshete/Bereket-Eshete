@@ -4,6 +4,26 @@ I’m an **AI engineer at iCogLabs**. I build agent harnesses that help AI agent
 
 My current research explores **world models** and how AI systems can predict what happens next in an environment. I’m also a computer science student at Unity University.
 
+## What I’m Building
+
+### Omega · iCogLabs
+
+I work with the iCogLabs team on Omega’s agent harness. My contributions help agents reuse context from related tasks, delegate work to specialist modules, and let users export and restore agent memory.
+
+[Agent context](https://github.com/iCog-Labs-Dev/Omega/pull/94) · [Task delegation](https://github.com/iCog-Labs-Dev/Omega/pull/59) · [Memory portability](https://github.com/iCog-Labs-Dev/Omega/pull/63) · [BGI Foundry follow-up](https://github.com/BGI-Foundry/Omega/pull/400)
+
+### MOSES · iCogLabs
+
+I helped extend a program-learning system in MeTTa to evolve tic-tac-toe strategies. I built the game engine and improved how candidate strategies were scored and tested against different opponents.
+
+[View my contributions](https://github.com/iCog-Labs-Dev/metta-moses/pulls?q=is%3Apr+author%3ABereket-Eshete)
+
+### Vault Sync
+
+I adapted BasicSync to sync Obsidian vaults between Android and Linux. My fork lets users select individual vault folders without granting Android’s **All files access** permission.
+
+[View the Vault Sync fork](https://github.com/Bereket-Eshete/BasicSync/tree/vault-sync)
+
 ## 🛠️ Tech Stack & Tools
 
 <div align='center'>
