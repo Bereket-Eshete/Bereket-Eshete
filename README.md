@@ -38,21 +38,6 @@ I adapted BasicSync to sync Obsidian vaults between Android and Linux. My fork l
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=72B6FF) ![Next.js](https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=FFFFFF) ![NestJS](https://img.shields.io/badge/NestJS-24292f?style=flat-square&logo=nestjs&logoColor=FA5B80) ![MongoDB](https://img.shields.io/badge/MongoDB-24292f?style=flat-square&logo=mongodb&logoColor=63DB91)
 
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Bereket-Eshete&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bereket-Eshete&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bereket-Eshete&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub Streak" />
-</div>
-
-
-
-
-
 ## 🤝 Let's Connect & Collaborate
 
 <div align="center">
