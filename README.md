@@ -1,29 +1,8 @@
+# Hi, I’m Bereket Eshete
 
-<h1 align="center" style="color: #00D9FF; font-size: 3rem; margin: 20px 0;">
-  👋 Hi, I'm Bereket Eshete
-</h1>
+I’m an **AI engineer at iCogLabs**. I build agent harnesses that help AI agents use tools, manage context, and carry memory across sessions.
 
-<div align="center">
-  
-[![Profile Views](https://komarev.com/ghpvc/?username=Bereket-Eshete&label=Profile%20Views&color=00D9FF&style=flat)](https://github.com/Bereket-Eshete)
-[![GitHub followers](https://img.shields.io/github/followers/Bereket-Eshete?label=Followers&style=social)](https://github.com/Bereket-Eshete)
-[![GitHub Stars](https://img.shields.io/github/stars/Bereket-Eshete?label=Stars&style=social)](https://github.com/Bereket-Eshete)
-</div>
-
-## 🚀 About Me
-
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-
-I'm a passionate AI Engineer at **iCogLabs**, dedicated to building intelligent systems that learn, adapt, and solve complex real-world problems, where I'm diving deep into the fascinating world of artificial intelligence and machine learning. 
-
-### 🎯 What I Do
-
-- 🎓 **Computer Science Student** at **Unity University**
-- 🔭 Currently working as an **AI/ML Engineer at iCogLab**
-- 🌱 Learning **Machine Learning** and **Full Stack Web Development**
-- 🧠 Passionate about **AI model development** and **web applications**
-- 🤝 **Open for collaboration** on **innovative projects** that solve real problems
-- 📚 Always exploring new technologies and best practices
+My current research explores **world models** and how AI systems can predict what happens next in an environment. I’m also a computer science student at Unity University.
 
 ## 🛠️ Tech Stack & Tools
 
