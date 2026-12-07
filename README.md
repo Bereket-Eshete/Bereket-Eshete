@@ -2,7 +2,7 @@
 
 I’m an **AI engineer at iCogLabs**. I build agent harnesses that help AI agents use tools, manage context, and carry memory across sessions.
 
-My current research explores **world models** and how AI systems can predict what happens next in an environment. I’m also a computer science student at Unity University.
+My current research explores **world models** and how AI systems can predict what happens next in an environment. I completed my computer science studies at Unity University.
 
 ## What I’m Building
 
